@@ -1,0 +1,2 @@
+PASS 4096 full-width divide/remainder cases
+tb/division.sv:30: $finish called at 1392660000 (1ps)

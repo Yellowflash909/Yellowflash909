@@ -1,0 +1,48 @@
+seed=1 PASS P=          0 C=          0 cycles=4003 retired=853 branches=38 wrong=37 D_hits=0 D_misses=0
+tb/test.sv:50: $finish called at 40065000 (1ps)
+seed=2 PASS P=          0 C=          0 cycles=4003 retired=853 branches=38 wrong=37 D_hits=0 D_misses=0
+tb/test.sv:50: $finish called at 40065000 (1ps)
+seed=3 PASS P=          0 C=          0 cycles=3970 retired=853 branches=38 wrong=37 D_hits=0 D_misses=0
+tb/test.sv:50: $finish called at 39735000 (1ps)
+seed=4 PASS P=          0 C=          0 cycles=3541 retired=853 branches=38 wrong=37 D_hits=0 D_misses=0
+tb/test.sv:50: $finish called at 35445000 (1ps)
+seed=5 PASS P=          0 C=          0 cycles=3904 retired=853 branches=38 wrong=37 D_hits=0 D_misses=0
+tb/test.sv:50: $finish called at 39075000 (1ps)
+seed=17 PASS P=          0 C=          0 cycles=3904 retired=853 branches=38 wrong=37 D_hits=0 D_misses=0
+tb/test.sv:50: $finish called at 39075000 (1ps)
+seed=1 PASS P=          0 C=          1 cycles=4715 retired=853 branches=38 wrong=37 D_hits=36 D_misses=3
+tb/test.sv:50: $finish called at 47185000 (1ps)
+seed=2 PASS P=          0 C=          1 cycles=4715 retired=853 branches=38 wrong=37 D_hits=36 D_misses=3
+tb/test.sv:50: $finish called at 47185000 (1ps)
+seed=3 PASS P=          0 C=          1 cycles=4682 retired=853 branches=38 wrong=37 D_hits=36 D_misses=3
+tb/test.sv:50: $finish called at 46855000 (1ps)
+seed=4 PASS P=          0 C=          1 cycles=4253 retired=853 branches=38 wrong=37 D_hits=36 D_misses=3
+tb/test.sv:50: $finish called at 42565000 (1ps)
+seed=5 PASS P=          0 C=          1 cycles=4616 retired=853 branches=38 wrong=37 D_hits=36 D_misses=3
+tb/test.sv:50: $finish called at 46195000 (1ps)
+seed=17 PASS P=          0 C=          1 cycles=4616 retired=853 branches=38 wrong=37 D_hits=36 D_misses=3
+tb/test.sv:50: $finish called at 46195000 (1ps)
+seed=1 PASS P=          1 C=          0 cycles=3945 retired=853 branches=38 wrong=8 D_hits=0 D_misses=0
+tb/test.sv:50: $finish called at 39485000 (1ps)
+seed=2 PASS P=          1 C=          0 cycles=3945 retired=853 branches=38 wrong=8 D_hits=0 D_misses=0
+tb/test.sv:50: $finish called at 39485000 (1ps)
+seed=3 PASS P=          1 C=          0 cycles=3912 retired=853 branches=38 wrong=8 D_hits=0 D_misses=0
+tb/test.sv:50: $finish called at 39155000 (1ps)
+seed=4 PASS P=          1 C=          0 cycles=3483 retired=853 branches=38 wrong=8 D_hits=0 D_misses=0
+tb/test.sv:50: $finish called at 34865000 (1ps)
+seed=5 PASS P=          1 C=          0 cycles=3846 retired=853 branches=38 wrong=8 D_hits=0 D_misses=0
+tb/test.sv:50: $finish called at 38495000 (1ps)
+seed=17 PASS P=          1 C=          0 cycles=3846 retired=853 branches=38 wrong=8 D_hits=0 D_misses=0
+tb/test.sv:50: $finish called at 38495000 (1ps)
+seed=1 PASS P=          1 C=          1 cycles=4658 retired=853 branches=38 wrong=8 D_hits=36 D_misses=3
+tb/test.sv:50: $finish called at 46615000 (1ps)
+seed=2 PASS P=          1 C=          1 cycles=4658 retired=853 branches=38 wrong=8 D_hits=36 D_misses=3
+tb/test.sv:50: $finish called at 46615000 (1ps)
+seed=3 PASS P=          1 C=          1 cycles=4625 retired=853 branches=38 wrong=8 D_hits=36 D_misses=3
+tb/test.sv:50: $finish called at 46285000 (1ps)
+seed=4 PASS P=          1 C=          1 cycles=4196 retired=853 branches=38 wrong=8 D_hits=36 D_misses=3
+tb/test.sv:50: $finish called at 41995000 (1ps)
+seed=5 PASS P=          1 C=          1 cycles=4559 retired=853 branches=38 wrong=8 D_hits=36 D_misses=3
+tb/test.sv:50: $finish called at 45625000 (1ps)
+seed=17 PASS P=          1 C=          1 cycles=4559 retired=853 branches=38 wrong=8 D_hits=36 D_misses=3
+tb/test.sv:50: $finish called at 45625000 (1ps)

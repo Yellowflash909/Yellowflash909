@@ -1,0 +1,20 @@
+name: RV32IM regression
+on:
+  push:
+    paths: ['RV32IM-SoC/**', '.github/workflows/rv32im.yml']
+  pull_request:
+    paths: ['RV32IM-SoC/**', '.github/workflows/rv32im.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  simulate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: RV32IM-SoC
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y iverilog yosys
+      - run: make test && make divide && make synth

@@ -1,0 +1,4 @@
+/sim
+/*.vcd
+/expected.txt
+__pycache__/
